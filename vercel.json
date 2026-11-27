@@ -2,7 +2,7 @@
   "redirects": [
     {
       "source": "/album",
-      "destination": "https://panel-invitados.vercel.app/subir/ligia-y-guillermo",
+      "destination": "https://panel-invitados-qr.vercel.app/subir/ligia-y-guillermo",
       "permanent": false
     }
   ]
